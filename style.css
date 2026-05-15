@@ -1,0 +1,14 @@
+#para {
+    text-shadow: none;
+    word-spacing: 4px;
+    letter-spacing: 4px;
+    text-decoration: rgb(219, 158, 101) wavy underline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration-thickness: calc();
+    text-align: center;
+    text-shadow: 2px 2px 2px #555;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-style: bold;
+
+}
